@@ -1,0 +1,2 @@
+# CYBER//OPS — Cloud
+Painel de defesa e OSINT de infraestrutura pública. Python 3.10+, sem dependências externas. A interface é pública, mas operações do servidor exigem CYBER_OPS_TOKEN (segredo de 32 caracteres ou mais). Auditorias HTTPS somente para domínios explicitamente cadastrados pelo administrador em CYBER_OPS_AUDIT_DOMAINS. Não há contas individuais. Evidências ficam no navegador; não envie dados sensíveis. Render Free pode hibernar.
